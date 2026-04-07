@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crush Cafe Abuja - Premium Coffee & Dining</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Crush Cafe</div>
+            <button class="menu-toggle" id="menuToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Crush Cafe<br>Abuja</h1>
+                <p class="tagline">Where Every Sip Tells a Story</p>
+                <p>Experience premium coffee and dining in the heart of Abuja. From artisanal brews to delicious meals, we craft moments that matter.</p>
+                <button class="cta-primary" onclick="showOrderForm()">Place an Order</button>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800&h=600&fit=crop" alt="Premium Coffee">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <h2 class="section-title fade-in">Why Choose Crush Cafe?</h2>
+        <p class="section-subtitle fade-in">Excellence in every detail</p>
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <div class="feature-icon">☕</div>
+                <h3>Premium Coffee</h3>
+                <p>Expertly sourced beans, roasted to perfection. Every cup is a masterpiece crafted by our skilled baristas.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🍽️</div>
+                <h3>Fresh Meals</h3>
+                <p>Delicious, freshly prepared meals using the finest local ingredients. From breakfast to dinner, we've got you covered.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">🚚</div>
+                <h3>Fast Delivery</h3>
+                <p>Quick and reliable delivery service across Abuja. Your favorite meals and drinks, delivered fresh to your door.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">✨</div>
+                <h3>Premium Experience</h3>
+                <p>From ambiance to service, we ensure every visit is memorable. Elegant setting, friendly staff, unforgettable moments.</p>
+            </div>
+        </div>
+
+        <p style="margin-top:1rem; font-size:0.9rem; opacity:0.7;">
+Trusted by customers across Abuja • Fast delivery • Fresh meals
+</p>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <h2 class="section-title fade-in">Our Signature Menu</h2>
+        <p class="section-subtitle fade-in">Handcrafted with love</p>
+        <div class="menu-grid">
+            <div class="menu-item fade-in">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop" class="menu-item-image" alt="Cappuccino">
+                <div class="menu-item-content">
+                    <h3>Signature Cappuccino</h3>
+                    <p class="menu-item-price">₦2,500</p>
+                    <p>Rich espresso topped with velvety steamed milk and a perfect foam crown.</p>
+                </div>
+            </div>
+            <div class="menu-item fade-in">
+                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=300&fit=crop" class="menu-item-image" alt="Pancakes">
+                <div class="menu-item-content">
+                    <h3>Fluffy Pancakes</h3>
+                    <p class="menu-item-price">₦3,000</p>
+                    <p>Stack of golden pancakes served with fresh berries, maple syrup, and whipped cream.</p>
+                </div>
+            </div>
+            <div class="menu-item fade-in">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" class="menu-item-image" alt="Salad">
+                <div class="menu-item-content">
+                    <h3>Caesar Salad</h3>
+                    <p class="menu-item-price">₦3,500</p>
+                    <p>Crisp romaine lettuce, parmesan, croutons, and our signature Caesar dressing.</p>
+                </div>
+            </div>
+            <div class="menu-item fade-in">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop" class="menu-item-image" alt="Pizza">
+                <div class="menu-item-content">
+                    <h3>Artisan Pizza</h3>
+                    <p class="menu-item-price">₦4,500</p>
+                    <p>Hand-tossed dough, fresh mozzarella, premium toppings, baked to perfection.</p>
+                </div>
+            </div>
+            <div class="menu-item fade-in">
+                <img src="https://images.unsplash.com/photo-1497534547324-0ebb3f052e88?w=400&h=300&fit=crop" class="menu-item-image" alt="Smoothie">
+                <div class="menu-item-content">
+                    <h3>Tropical Smoothie</h3>
+                    <p class="menu-item-price">₦2,000</p>
+                    <p>Refreshing blend of fresh tropical fruits, perfect for hot Abuja days.</p>
+                </div>
+            </div>
+            <div class="menu-item fade-in">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" class="menu-item-image" alt="Dessert">
+                <div class="menu-item-content">
+                    <h3>Chocolate Lava Cake</h3>
+                    <p class="menu-item-price">₦3,000</p>
+                    <p>Decadent chocolate cake with a molten center, served with vanilla ice cream.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <h2 class="section-title fade-in">How It Works</h2>
+        <p class="section-subtitle fade-in">Simple, fast, delicious</p>
+        <div class="steps">
+            <div class="step fade-in">
+                <div class="step-number">1</div>
+                <h3>Browse Menu</h3>
+                <p>Explore our carefully curated selection of premium coffee, meals, and treats.</p>
+            </div>
+            <div class="step fade-in">
+                <div class="step-number">2</div>
+                <h3>Place Order</h3>
+                <p>Fill out our simple order form or continue via WhatsApp for instant service.</p>
+            </div>
+            <div class="step fade-in">
+                <div class="step-number">3</div>
+                <h3>Fast Delivery</h3>
+                <p>Sit back and relax. We'll deliver your order fresh and hot to your location.</p>
+            </div>
+            <div class="step fade-in">
+                <div class="step-number">4</div>
+                <h3>Enjoy!</h3>
+                <p>Savor the premium quality and taste that makes Crush Cafe special.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-content">
+            <div class="about-text fade-in">
+                <h2>About Crush Cafe</h2>
+                <p>Founded in the heart of Abuja, Crush Cafe was born from a passion for exceptional coffee and a vision to create a space where quality meets comfort.</p>
+                <p>We believe that great food and drinks bring people together. That's why we source only the finest ingredients, train our staff to excellence, and create an atmosphere where every guest feels at home.</p>
+                <p>Whether you're grabbing a quick espresso, enjoying a leisurely brunch, or ordering delivery for your team, we're committed to making every experience memorable.</p>
+            </div>
+            <div class="about-image fade-in">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&h=500&fit=crop" alt="Cafe Interior">
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order" class="order-section">
+        <div class="order-container">
+            <a href="#home" class="btn-back" onclick="hideOrderForm()">← Back to Home</a>
+            
+            <div id="successMessage" class="success-message"></div>
+            
+            <div class="order-header">
+                <h2>Place Your Order</h2>
+                <p>Place your order in seconds — we’ll confirm immediately</p>
+            </div>
+            
+            <form id="orderForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="080XXXXXXXX">
+                </div>
+                
+                <div class="form-group">
+                    <label for="meal">Select Your Meal *</label>
+                    <select id="meal" name="meal" required>
+                        <option value="">Choose a meal...</option>
+                        <option value="Signature Cappuccino - ₦2,500">Signature Cappuccino - ₦2,500</option>
+                        <option value="Fluffy Pancakes - ₦3,000">Fluffy Pancakes - ₦3,000</option>
+                        <option value="Caesar Salad - ₦3,500">Caesar Salad - ₦3,500</option>
+                        <option value="Artisan Pizza - ₦4,500">Artisan Pizza - ₦4,500</option>
+                        <option value="Tropical Smoothie - ₦2,000">Tropical Smoothie - ₦2,000</option>
+                        <option value="Chocolate Lava Cake - ₦3,000">Chocolate Lava Cake - ₦3,000</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Quantity</label>
+                    <div class="quantity-control">
+                        <button type="button" class="quantity-btn" onclick="decreaseQuantity()">-</button>
+                        <span class="quantity-display" id="quantity">1</span>
+                        <button type="button" class="quantity-btn" onclick="increaseQuantity()">+</button>
+                    </div>
+                    <input type="hidden" id="quantityInput" name="quantity" value="1">
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">Delivery Address *</label>
+                    <input type="text" id="address" name="address" required placeholder="Enter your delivery address in Abuja">
+                </div>
+                
+                <div class="form-group">
+                    <label for="notes">Special Instructions (Optional)</label>
+                    <textarea id="notes" name="notes" placeholder="Any special requests or dietary requirements?"></textarea>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Submit Order</button>
+                    <button type="button" class="btn-whatsapp" id="whatsappBtn" onclick="continueOnWhatsApp()">Continue on WhatsApp</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title fade-in">Get In Touch</h2>
+        <p class="section-subtitle fade-in">We'd love to hear from you</p>
+        
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-item-text">
+                        <h3>Location</h3>
+                        <p>1st avenue, Bonny B corner shop,<br> Gwarinpa, Abuja</p>
+                    </div>
+                </div>
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-item-text">
+                        <h3>Phone</h3>
+                        <p>+234 810 984 0554</p>
+                    </div>
+                </div>
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-item-text">
+                        <h3>Email</h3>
+                        <p>hello@crushcafe.ng</p>
+                    </div>
+                </div>
+                <div class="contact-item fade-in">
+                    <div class="contact-icon">⏰</div>
+                    <div class="contact-item-text">
+                        <h3>Hours</h3>
+                        <p>Mon - Sat: 8:00 AM - 10:00 PM<br>Sunday: 10:00 AM - 8:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form fade-in">
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="form-group">
+                        <label for="contact-name">Name</label>
+                        <input type="text" id="contact-name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email</label>
+                        <input type="email" id="contact-email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Crush Cafe Abuja. All rights reserved. Crafted with ❤️ in Nigeria</p>
+    </footer>
+
+    <a href="https://wa.me/2348109840554" class="floating-whatsapp" target="_blank">💬</a>
+
+    <script src="index.js"></script>
+</body>
+</html>
+
+
+
+
