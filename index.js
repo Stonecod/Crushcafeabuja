@@ -34,6 +34,38 @@ function hideOrderForm() {
     return false;
 }
 
+// Buy Meal Function - Auto-fills form and scrolls to order section
+function buyMeal(mealName) {
+    // Show the order form
+    const orderSection = document.getElementById('order');
+    orderSection.classList.add('active');
+    
+    // Wait for the section to be visible, then scroll and auto-fill
+    setTimeout(() => {
+        // Scroll to order section smoothly
+        orderSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        
+        // Auto-fill the meal dropdown
+        const mealSelect = document.getElementById('meal');
+        mealSelect.value = mealName;
+        
+        // Reset quantity to 1
+        quantity = 1;
+        updateQuantityDisplay();
+        
+        // Update WhatsApp link with selected meal
+        updateWhatsAppLink();
+        
+        // Optional: Focus on the name field for better UX
+        setTimeout(() => {
+            const nameInput = document.getElementById('name');
+            if (!nameInput.value) {
+                nameInput.focus();
+            }
+        }, 500);
+    }, 100);
+}
+
 // Quantity controls
 let quantity = 1;
 

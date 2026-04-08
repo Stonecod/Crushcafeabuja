@@ -62,11 +62,24 @@ nav {
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-image {
+    height: 45px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.logo-text {
     font-family: 'Playfair Display', serif;
     font-size: 1.8rem;
     font-weight: 700;
     color: var(--primary);
     letter-spacing: -0.5px;
+    display: none;
 }
 
 .nav-links {
@@ -198,7 +211,7 @@ nav {
 .hero-text .tagline {
     font-size: 1.4rem;
     color: var(--text-light);
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
     font-weight: 300;
     letter-spacing: 0.5px;
 }
@@ -206,8 +219,39 @@ nav {
 .hero-text p {
     font-size: 1.1rem;
     color: var(--text-light);
-    margin-bottom: 3rem;
+    margin-bottom: 1.5rem;
     line-height: 1.8;
+}
+
+.hero-trust {
+    background: rgba(139, 69, 19, 0.05);
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.hero-trust p {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin: 0;
+    font-weight: 500;
+}
+
+.hero-offer {
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    margin-bottom: 2rem;
+    display: inline-block;
+    box-shadow: 0 5px 15px rgba(255, 165, 0, 0.3);
+}
+
+.hero-offer p {
+    font-size: 1rem;
+    color: var(--white);
+    margin: 0;
+    font-weight: 600;
 }
 
 .cta-primary {
@@ -267,6 +311,94 @@ nav {
 .hero-image-wrapper img {
     width: 100%;
     height: 600px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Vibe Section */
+.vibe-section {
+    padding: 6rem 5%;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.vibe-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 30% 40%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 60%, rgba(255, 105, 180, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.vibe-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.vibe-text .section-title {
+    color: var(--white);
+    text-align: left;
+    font-size: 3.2rem;
+    margin-bottom: 1rem;
+}
+
+.vibe-text .section-subtitle {
+    color: rgba(255, 255, 255, 0.8);
+    text-align: left;
+    font-size: 1.2rem;
+    margin-bottom: 3rem;
+}
+
+.vibe-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.vibe-feature {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.vibe-icon {
+    font-size: 2.5rem;
+    flex-shrink: 0;
+}
+
+.vibe-feature-text h3 {
+    color: var(--white);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.vibe-feature-text p {
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.7;
+}
+
+.vibe-image {
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.vibe-image img {
+    width: 100%;
+    height: 100%;
     object-fit: cover;
     display: block;
 }
@@ -387,12 +519,155 @@ nav {
 .menu-item p {
     color: var(--text-light);
     line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.btn-buy {
+    width: 100%;
+    padding: 0.9rem 1.5rem;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    color: var(--white);
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(139, 69, 19, 0.2);
+}
+
+.btn-buy:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(139, 69, 19, 0.3);
+}
+
+.btn-buy:active {
+    transform: translateY(0);
+}
+
+/* Testimonials Section */
+.testimonials {
+    padding: 6rem 5%;
+    background: var(--white);
+}
+
+.testimonials-grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2.5rem;
+}
+
+.testimonial-card {
+    background: var(--cream);
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(139, 69, 19, 0.1);
+    transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(139, 69, 19, 0.15);
+}
+
+.testimonial-stars {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.testimonial-text {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    font-style: italic;
+}
+
+.testimonial-author {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* Social Section */
+.social-section {
+    padding: 5rem 5%;
+    background: linear-gradient(135deg, #E1306C 0%, #C13584 50%, #833AB4 100%);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.social-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 30% 50%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.social-content {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.social-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: var(--white);
+    margin-bottom: 1rem;
+}
+
+.social-content > p {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 2rem;
+}
+
+.social-handle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.instagram-icon {
+    font-size: 2rem;
+}
+
+.social-handle a {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.social-handle a:hover {
+    transform: scale(1.05);
+    text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.social-cta {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 500;
 }
 
 /* How It Works */
 .how-it-works {
     padding: 6rem 5%;
-    background: var(--white);
+    background: linear-gradient(135deg, var(--accent) 0%, var(--cream) 100%);
 }
 
 .steps {
@@ -438,7 +713,7 @@ nav {
 /* About Section */
 .about {
     padding: 6rem 5%;
-    background: linear-gradient(135deg, var(--accent) 0%, var(--cream) 100%);
+    background: var(--white);
 }
 
 .about-content {
@@ -739,6 +1014,58 @@ footer p {
     display: block;
 }
 
+/* Floating WhatsApp Button */
+.floating-whatsapp {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(135deg, #25D366 0%, #20BA5A 100%);
+    color: white;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+    z-index: 999;
+    transition: all 0.3s ease;
+    border: 3px solid white;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.floating-whatsapp:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 12px 35px rgba(37, 211, 102, 0.6);
+}
+
+.whatsapp-icon {
+    width: 24px;
+    height: 24px;
+}
+
+/* Scroll animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 /* Mobile Responsive */
 @media (max-width: 1024px) {
     .menu-toggle {
@@ -751,7 +1078,7 @@ footer p {
         left: 0;
         width: 100%;
         height: 100vh;
-        background: rgba(250, 246, 241, 0.95);
+        background: rgba(250, 246, 241, 0.98);
         flex-direction: column;
         justify-content: center;
         align-items: center;
@@ -776,7 +1103,6 @@ footer p {
         padding: 1rem 2rem;
         border-radius: 10px;
         transition: all 0.3s ease;
-        box-shadow: 0 5px 15px rgba(139, 69, 19, 0.2);
     }
 
     .nav-links a:hover {
@@ -786,16 +1112,8 @@ footer p {
         box-shadow: 0 10px 25px rgba(139, 69, 19, 0.3);
     }
 
-    .nav-links a:active {
-        transform: translateY(0);
-        box-shadow: 0 5px 15px rgba(139, 69, 19, 0.2);
-    }
-
-    .nav-links a:visited {
-        color: var(--text-dark);
-    }
-
     .hero-content,
+    .vibe-content,
     .about-content,
     .contact-content {
         grid-template-columns: 1fr;
@@ -810,6 +1128,18 @@ footer p {
         font-size: 2.5rem;
     }
 
+    .vibe-text .section-title {
+        text-align: center;
+    }
+
+    .vibe-text .section-subtitle {
+        text-align: center;
+    }
+
+    .vibe-features {
+        grid-template-columns: 1fr;
+    }
+
     .order-container {
         padding: 2rem;
     }
@@ -820,6 +1150,28 @@ footer p {
 
     .hero-image-wrapper img {
         height: 400px;
+    }
+
+    .floating-whatsapp {
+        width: 60px;
+        height: 60px;
+        bottom: 20px;
+        right: 20px;
+    }
+
+    .whatsapp-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .logo-image {
+        height: 42px;
+    }
+}
+
+@media (max-width: 768px) {
+    .logo-image {
+        height: 40px;
     }
 }
 
@@ -836,37 +1188,23 @@ footer p {
         font-size: 2rem;
     }
 
+    .vibe-text .section-title {
+        font-size: 2.2rem;
+    }
+
     .order-header h2 {
         font-size: 2.2rem;
     }
-}
 
-/* Scroll animations */
-.fade-in {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: all 0.8s ease;
-}
+    .social-content h2 {
+        font-size: 2.2rem;
+    }
 
-.fade-in.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
+    .social-handle a {
+        font-size: 1.5rem;
+    }
 
-.floating-whatsapp {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    background: #25D366;
-    color: white;
-    font-size: 1.5rem;
-    width: 55px;
-    height: 55px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-decoration: none;
-    box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
-    z-index: 999;
+    .logo-image {
+        height: 40px;
+    }
 }

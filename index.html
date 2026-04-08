@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crush Cafe Abuja - Premium Coffee & Dining</title>
+    <title>Crush Cafe Abuja - Where Great Food Meets Amazing Vibes</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -11,7 +11,10 @@
     <!-- Header -->
     <header>
         <nav>
-            <div class="logo">Crush Cafe</div>
+            <div class="logo">
+                <img src="crushcafelogo-removebg-preview.png" alt="Crush Cafe Abuja" class="logo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <span class="logo-text">Crush Cafe</span>
+            </div>
             <button class="menu-toggle" id="menuToggle">
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -19,7 +22,7 @@
             </button>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#features">Features</a></li>
+                <li><a href="#vibe">The Vibe</a></li>
                 <li><a href="#menu">Menu</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -32,9 +35,15 @@
         <div class="hero-content">
             <div class="hero-text">
                 <h1>Crush Cafe<br>Abuja</h1>
-                <p class="tagline">Where Every Sip Tells a Story</p>
-                <p>Experience premium coffee and dining in the heart of Abuja. From artisanal brews to delicious meals, we craft moments that matter.</p>
-                <button class="cta-primary" onclick="showOrderForm()">Place an Order</button>
+                <p class="tagline">Where Great Food Meets Amazing Vibes</p>
+                <p>Experience the best cafe culture in Abuja — live music, great food, and unforgettable moments. Your go-to spot for hangouts, karaoke nights, and incredible flavors.</p>
+                <div class="hero-trust">
+                    <p>✨ Trusted by customers across Abuja • Fast delivery • Great vibes</p>
+                </div>
+                <div class="hero-offer">
+                    <p>🎁 Free delivery on orders above ₦10,000</p>
+                </div>
+                <button class="cta-primary" onclick="showOrderForm()">Order Now</button>
             </div>
             <div class="hero-image">
                 <div class="hero-image-wrapper">
@@ -44,9 +53,53 @@
         </div>
     </section>
 
+    <!-- Vibe / Experience Section -->
+    <section id="vibe" class="vibe-section">
+        <div class="vibe-content">
+            <div class="vibe-text">
+                <h2 class="section-title fade-in">It's Not Just Food — It's The Vibe</h2>
+                <p class="section-subtitle fade-in">The energy is unmatched. The crowd is amazing. The memories are unforgettable.</p>
+                
+                <div class="vibe-features">
+                    <div class="vibe-feature fade-in">
+                        <div class="vibe-icon">🎵</div>
+                        <div class="vibe-feature-text">
+                            <h3>Live Music Nights</h3>
+                            <p>Feel the rhythm every weekend with live performances from Abuja's best artists</p>
+                        </div>
+                    </div>
+                    <div class="vibe-feature fade-in">
+                        <div class="vibe-icon">🎤</div>
+                        <div class="vibe-feature-text">
+                            <h3>Karaoke Sessions</h3>
+                            <p>Grab the mic and show off your skills — every Thursday is karaoke night!</p>
+                        </div>
+                    </div>
+                    <div class="vibe-feature fade-in">
+                        <div class="vibe-icon">🎉</div>
+                        <div class="vibe-feature-text">
+                            <h3>Social Atmosphere</h3>
+                            <p>Meet people, make connections, and enjoy the most vibrant cafe scene in Abuja</p>
+                        </div>
+                    </div>
+                    <div class="vibe-feature fade-in">
+                        <div class="vibe-icon">✨</div>
+                        <div class="vibe-feature-text">
+                            <h3>Weekend Vibes</h3>
+                            <p>Saturdays and Sundays hit different here — the perfect place to unwind and recharge</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="vibe-image fade-in">
+                <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?w=600&h=500&fit=crop" alt="Cafe Vibes">
+            </div>
+        </div>
+    </section>
+
     <!-- Features Section -->
     <section id="features" class="features">
-        <h2 class="section-title fade-in">Why Choose Crush Cafe?</h2>
+        <h2 class="section-title fade-in">Why Crush Cafe?</h2>
         <p class="section-subtitle fade-in">Excellence in every detail</p>
         <div class="features-grid">
             <div class="feature-card fade-in">
@@ -70,10 +123,6 @@
                 <p>From ambiance to service, we ensure every visit is memorable. Elegant setting, friendly staff, unforgettable moments.</p>
             </div>
         </div>
-
-        <p style="margin-top:1rem; font-size:0.9rem; opacity:0.7;">
-Trusted by customers across Abuja • Fast delivery • Fresh meals
-</p>
     </section>
 
     <!-- Menu Section -->
@@ -87,6 +136,7 @@ Trusted by customers across Abuja • Fast delivery • Fresh meals
                     <h3>Signature Cappuccino</h3>
                     <p class="menu-item-price">₦2,500</p>
                     <p>Rich espresso topped with velvety steamed milk and a perfect foam crown.</p>
+                    <button class="btn-buy" onclick="buyMeal('Signature Cappuccino - ₦2,500')">👉 Buy</button>
                 </div>
             </div>
             <div class="menu-item fade-in">
@@ -95,6 +145,7 @@ Trusted by customers across Abuja • Fast delivery • Fresh meals
                     <h3>Fluffy Pancakes</h3>
                     <p class="menu-item-price">₦3,000</p>
                     <p>Stack of golden pancakes served with fresh berries, maple syrup, and whipped cream.</p>
+                    <button class="btn-buy" onclick="buyMeal('Fluffy Pancakes - ₦3,000')">👉 Buy</button>
                 </div>
             </div>
             <div class="menu-item fade-in">
@@ -103,6 +154,7 @@ Trusted by customers across Abuja • Fast delivery • Fresh meals
                     <h3>Caesar Salad</h3>
                     <p class="menu-item-price">₦3,500</p>
                     <p>Crisp romaine lettuce, parmesan, croutons, and our signature Caesar dressing.</p>
+                    <button class="btn-buy" onclick="buyMeal('Caesar Salad - ₦3,500')">👉 Buy</button>
                 </div>
             </div>
             <div class="menu-item fade-in">
@@ -111,6 +163,7 @@ Trusted by customers across Abuja • Fast delivery • Fresh meals
                     <h3>Artisan Pizza</h3>
                     <p class="menu-item-price">₦4,500</p>
                     <p>Hand-tossed dough, fresh mozzarella, premium toppings, baked to perfection.</p>
+                    <button class="btn-buy" onclick="buyMeal('Artisan Pizza - ₦4,500')">👉 Buy</button>
                 </div>
             </div>
             <div class="menu-item fade-in">
@@ -119,6 +172,7 @@ Trusted by customers across Abuja • Fast delivery • Fresh meals
                     <h3>Tropical Smoothie</h3>
                     <p class="menu-item-price">₦2,000</p>
                     <p>Refreshing blend of fresh tropical fruits, perfect for hot Abuja days.</p>
+                    <button class="btn-buy" onclick="buyMeal('Tropical Smoothie - ₦2,000')">👉 Buy</button>
                 </div>
             </div>
             <div class="menu-item fade-in">
@@ -127,8 +181,45 @@ Trusted by customers across Abuja • Fast delivery • Fresh meals
                     <h3>Chocolate Lava Cake</h3>
                     <p class="menu-item-price">₦3,000</p>
                     <p>Decadent chocolate cake with a molten center, served with vanilla ice cream.</p>
+                    <button class="btn-buy" onclick="buyMeal('Chocolate Lava Cake - ₦3,000')">👉 Buy</button>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Testimonials Section -->
+    <section class="testimonials">
+        <h2 class="section-title fade-in">What Customers Say</h2>
+        <p class="section-subtitle fade-in">Don't just take our word for it</p>
+        <div class="testimonials-grid">
+            <div class="testimonial-card fade-in">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Amazing atmosphere and great food! This is my go-to spot whenever I want to hang out with friends in Abuja. The vibes are unmatched."</p>
+                <p class="testimonial-author">— Chioma A.</p>
+            </div>
+            <div class="testimonial-card fade-in">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Perfect spot to hang out in Abuja. The karaoke nights are so much fun, and the coffee is actually really good. Love this place!"</p>
+                <p class="testimonial-author">— Tunde O.</p>
+            </div>
+            <div class="testimonial-card fade-in">
+                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"The energy here is incredible. Great music, delicious food, and friendly staff. Crush Cafe has become my weekend ritual."</p>
+                <p class="testimonial-author">— Sarah M.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram / Social Section -->
+    <section class="social-section">
+        <div class="social-content fade-in">
+            <h2>Follow Our Vibe</h2>
+            <p>See what's happening at Crush Cafe — live music, happy customers, and mouthwatering food</p>
+            <div class="social-handle">
+                <span class="instagram-icon">📸</span>
+                <a href="https://instagram.com/crushcafeabuja" target="_blank">@crushcafeabuja</a>
+            </div>
+            <p class="social-cta">Tag us in your photos and we'll feature you on our page! 🎉</p>
         </div>
     </section>
 
@@ -145,7 +236,7 @@ Trusted by customers across Abuja • Fast delivery • Fresh meals
             <div class="step fade-in">
                 <div class="step-number">2</div>
                 <h3>Place Order</h3>
-                <p>Fill out our simple order form or continue via WhatsApp for instant service.</p>
+                <p>Click "Buy" on any item or fill out our simple order form for instant service.</p>
             </div>
             <div class="step fade-in">
                 <div class="step-number">3</div>
@@ -184,7 +275,7 @@ Trusted by customers across Abuja • Fast delivery • Fresh meals
             
             <div class="order-header">
                 <h2>Place Your Order</h2>
-                <p>Place your order in seconds — we’ll confirm immediately</p>
+                <p>Place your order in seconds — we'll confirm immediately</p>
             </div>
             
             <form id="orderForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
@@ -301,12 +392,13 @@ Trusted by customers across Abuja • Fast delivery • Fresh meals
         <p>&copy; 2026 Crush Cafe Abuja. All rights reserved. Crafted with ❤️ in Nigeria</p>
     </footer>
 
-    <a href="https://wa.me/2348109840554" class="floating-whatsapp" target="_blank">💬</a>
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/2348109840554" class="floating-whatsapp" target="_blank" title="Chat with us on WhatsApp">
+        <svg class="whatsapp-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16.004 0C7.174 0 0 7.176 0 16c0 2.855.756 5.544 2.085 7.922L.08 31.584l8.064-2.112C10.32 30.36 13.068 31.2 16.004 31.2c8.83 0 16-7.176 16-16S24.834 0 16.004 0zm8.288 22.4c-.368.992-1.824 1.888-2.816 1.984-.992.096-2.224.176-3.52-.96-1.92-1.728-3.136-4.032-3.232-4.128-.096-.096-.08-.144-.08-.192 0-.048-.032-.08-.08-.128-.048-.048-2.24-1.088-2.24-2.144 0-1.056 1.424-1.44 1.92-1.52.048 0 .096-.016.144-.016.048 0 .08.016.112.048.032.032.464.528.464.528.016.048.24.288.24.288s.064.096.032.16c-.032.064-.048.096-.048.096-.016.048-.032.08-.016.128.016.048.24.368.528.64.384.368.848.512 1.36.432.512-.08 3.024-1.232 3.472-1.408.448-.176.736-.144 1.008.08.272.224.272 1.312.192 1.456-.08.144-.576 1.024-.576 1.024z" fill="white"/>
+        </svg>
+    </a>
 
     <script src="index.js"></script>
 </body>
 </html>
-
-
-
-
