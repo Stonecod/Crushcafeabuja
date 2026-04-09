@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Crush Cafe Abuja - Where Great Food Meets Amazing Vibes</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -38,10 +39,10 @@
                 <p class="tagline">Where Great Food Meets Amazing Vibes</p>
                 <p>Experience the best cafe culture in Abuja — live music, great food, and unforgettable moments. Your go-to spot for hangouts, karaoke nights, and incredible flavors.</p>
                 <div class="hero-trust">
-                    <p>✨ Trusted by customers across Abuja • Fast delivery • Great vibes</p>
+                    <p>Trusted by customers across Abuja • Fast delivery • Great vibes</p>
                 </div>
                 <div class="hero-offer">
-                    <p>🎁 Free delivery on orders above ₦10,000</p>
+                    <p>Free delivery on orders above ₦10,000</p>
                 </div>
                 <button class="cta-primary" onclick="showOrderForm()">Order Now</button>
             </div>
@@ -68,7 +69,6 @@
         </div>
     </section>
 
-
     <!-- Vibe / Experience Section -->
     <section id="vibe" class="vibe-section">
         <div class="vibe-content">
@@ -78,28 +78,28 @@
                 
                 <div class="vibe-features">
                     <div class="vibe-feature fade-in">
-                        <div class="vibe-icon">🎵</div>
+                        <span class="material-symbols-outlined vibe-icon">music_note</span>
                         <div class="vibe-feature-text">
                             <h3>Live Music Nights</h3>
                             <p>Feel the rhythm every weekend with live performances from Abuja's best artists</p>
                         </div>
                     </div>
                     <div class="vibe-feature fade-in">
-                        <div class="vibe-icon">🎤</div>
+                        <span class="material-symbols-outlined vibe-icon">mic</span>
                         <div class="vibe-feature-text">
                             <h3>Karaoke Sessions</h3>
                             <p>Grab the mic and show off your skills — every Thursday is karaoke night!</p>
                         </div>
                     </div>
                     <div class="vibe-feature fade-in">
-                        <div class="vibe-icon">🎉</div>
+                        <span class="material-symbols-outlined vibe-icon">groups</span>
                         <div class="vibe-feature-text">
                             <h3>Social Atmosphere</h3>
                             <p>Meet people, make connections, and enjoy the most vibrant cafe scene in Abuja</p>
                         </div>
                     </div>
                     <div class="vibe-feature fade-in">
-                        <div class="vibe-icon">✨</div>
+                        <span class="material-symbols-outlined vibe-icon">celebration</span>
                         <div class="vibe-feature-text">
                             <h3>Weekend Vibes</h3>
                             <p>Saturdays and Sundays hit different here — the perfect place to unwind and recharge</p>
@@ -108,7 +108,7 @@
                 </div>
             </div>
             <div class="vibe-image fade-in">
-                <img src="Cafevibes.jpg" alt="Cafe Vibes">
+                <img src="Crushcafevibes.jpg" alt="Cafe Vibes">
             </div>
         </div>
     </section>
@@ -119,22 +119,22 @@
         <p class="section-subtitle fade-in">Excellence in every detail</p>
         <div class="features-grid">
             <div class="feature-card fade-in">
-                <div class="feature-icon">☕</div>
+                <span class="material-symbols-outlined feature-icon">coffee</span>
                 <h3>Premium Coffee</h3>
                 <p>Expertly sourced beans, roasted to perfection. Every cup is a masterpiece crafted by our skilled baristas.</p>
             </div>
             <div class="feature-card fade-in">
-                <div class="feature-icon">🍽️</div>
+                <span class="material-symbols-outlined feature-icon">restaurant</span>
                 <h3>Fresh Meals</h3>
                 <p>Delicious, freshly prepared meals using the finest local ingredients. From breakfast to dinner, we've got you covered.</p>
             </div>
             <div class="feature-card fade-in">
-                <div class="feature-icon">🚚</div>
+                <span class="material-symbols-outlined feature-icon">local_shipping</span>
                 <h3>Fast Delivery</h3>
                 <p>Quick and reliable delivery service across Abuja. Your favorite meals and drinks, delivered fresh to your door.</p>
             </div>
             <div class="feature-card fade-in">
-                <div class="feature-icon">✨</div>
+                <span class="material-symbols-outlined feature-icon">star</span>
                 <h3>Premium Experience</h3>
                 <p>From ambiance to service, we ensure every visit is memorable. Elegant setting, friendly staff, unforgettable moments.</p>
             </div>
@@ -145,6 +145,54 @@
     <section id="menu" class="menu">
         <h2 class="section-title fade-in">Our Signature Menu</h2>
         <p class="section-subtitle fade-in">Handcrafted with love</p>
+        
+        <!-- Coffee & Drinks -->
+        <div class="menu-category fade-in">
+            <h3 class="menu-category-title">Coffee & Drinks</h3>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-item fade-in">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop" class="menu-item-image" alt="Cappuccino">
+                <div class="menu-item-content">
+                    <h3>Signature Cappuccino</h3>
+                    <p class="menu-item-price">₦2,500</p>
+                    <p>Rich espresso topped with velvety steamed milk and a perfect foam crown.</p>
+                    <button class="btn-buy" onclick="buyMeal('Signature Cappuccino - ₦2,500')">Buy Now</button>
+                </div>
+            </div>
+            <div class="menu-item fade-in">
+                <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400&h=300&fit=crop" class="menu-item-image" alt="Iced Latte">
+                <div class="menu-item-content">
+                    <h3>Iced Latte</h3>
+                    <p class="menu-item-price">₦3,000</p>
+                    <p>Smooth espresso over ice with cold milk. Perfect for hot Abuja afternoons.</p>
+                    <button class="btn-buy" onclick="buyMeal('Iced Latte - ₦3,000')">Buy Now</button>
+                </div>
+            </div>
+            <div class="menu-item fade-in">
+                <img src="https://images.unsplash.com/photo-1497534547324-0ebb3f052e88?w=400&h=300&fit=crop" class="menu-item-image" alt="Tropical Smoothie">
+                <div class="menu-item-content">
+                    <h3>Tropical Smoothie</h3>
+                    <p class="menu-item-price">₦2,000</p>
+                    <p>Refreshing blend of fresh tropical fruits. Natural and energizing.</p>
+                    <button class="btn-buy" onclick="buyMeal('Tropical Smoothie - ₦2,000')">Buy Now</button>
+                </div>
+            </div>
+            <div class="menu-item fade-in">
+                <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&h=300&fit=crop" class="menu-item-image" alt="Fresh Juice">
+                <div class="menu-item-content">
+                    <h3>Fresh Juice</h3>
+                    <p class="menu-item-price">₦1,800</p>
+                    <p>Freshly squeezed orange, pineapple, or watermelon juice. Pure and refreshing.</p>
+                    <button class="btn-buy" onclick="buyMeal('Fresh Juice - ₦1,800')">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Meals -->
+        <div class="menu-category fade-in">
+            <h3 class="menu-category-title">Meals</h3>
+        </div>
         <div class="menu-grid">
             <div class="menu-item fade-in">
                 <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=400&h=300&fit=crop" class="menu-item-image" alt="Crush Club Sandwich">
@@ -152,7 +200,7 @@
                     <h3>Crush Club Sandwich</h3>
                     <p class="menu-item-price">₦7,500</p>
                     <p>Smoked turkey, crisp lettuce, tomato, and house sauce on toasted bread.</p>
-                    <button class="btn-buy" onclick="buyMeal('Crush Club Sandwich - ₦7,500')">👉 Buy</button>
+                    <button class="btn-buy" onclick="buyMeal('Crush Club Sandwich - ₦7,500')">Buy Now</button>
                 </div>
             </div>
             <div class="menu-item fade-in">
@@ -161,7 +209,7 @@
                     <h3>Chicken Shawarma</h3>
                     <p class="menu-item-price">₦4,500</p>
                     <p>Spiced chicken shawarma with sausage, salad, and signature sauce.</p>
-                    <button class="btn-buy" onclick="buyMeal('Chicken Shawarma - ₦4,500')">👉 Buy</button>
+                    <button class="btn-buy" onclick="buyMeal('Chicken Shawarma - ₦4,500')">Buy Now</button>
                 </div>
             </div>
             <div class="menu-item fade-in">
@@ -170,16 +218,16 @@
                     <h3>Beef Burger</h3>
                     <p class="menu-item-price">₦11,250</p>
                     <p>Juicy beef patty, melted cheese, fresh lettuce and tomato in every bite.</p>
-                    <button class="btn-buy" onclick="buyMeal('Beef Burger - ₦11,250')">👉 Buy</button>
+                    <button class="btn-buy" onclick="buyMeal('Beef Burger - ₦11,250')">Buy Now</button>
                 </div>
             </div>
             <div class="menu-item fade-in">
-                <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&h=300&fit=crop" class="menu-item-image" alt="Chicken Fried Rice">
+                <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400&h=300&fit=crop" class="menu-item-image" alt="Chicken Fried Rice">
                 <div class="menu-item-content">
                     <h3>Chicken Fried Rice</h3>
                     <p class="menu-item-price">₦11,250</p>
                     <p>Savory fried rice tossed with tender chicken, vegetables, and egg.</p>
-                    <button class="btn-buy" onclick="buyMeal('Chicken Fried Rice - ₦11,250')">👉 Buy</button>
+                    <button class="btn-buy" onclick="buyMeal('Chicken Fried Rice - ₦11,250')">Buy Now</button>
                 </div>
             </div>
             <div class="menu-item fade-in">
@@ -188,7 +236,7 @@
                     <h3>Crush Special Noodles</h3>
                     <p class="menu-item-price">₦13,750</p>
                     <p>Flavorful noodles loaded with chicken, shrimp and signature spices.</p>
-                    <button class="btn-buy" onclick="buyMeal('Crush Special Noodles - ₦13,750')">👉 Buy</button>
+                    <button class="btn-buy" onclick="buyMeal('Crush Special Noodles - ₦13,750')">Buy Now</button>
                 </div>
             </div>
             <div class="menu-item fade-in">
@@ -197,7 +245,7 @@
                     <h3>Beef Goulash</h3>
                     <p class="menu-item-price">₦13,000</p>
                     <p>Tender beef in rich, aromatic sauce served with rice or bread.</p>
-                    <button class="btn-buy" onclick="buyMeal('Beef Goulash - ₦13,000')">👉 Buy</button>
+                    <button class="btn-buy" onclick="buyMeal('Beef Goulash - ₦13,000')">Buy Now</button>
                 </div>
             </div>
         </div>
@@ -209,20 +257,24 @@
         <p class="section-subtitle fade-in">Don't just take our word for it</p>
         <div class="testimonials-grid">
             <div class="testimonial-card fade-in">
-                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <div class="testimonial-stars">★★★★★</div>
                 <p class="testimonial-text">"Amazing atmosphere and great food! This is my go-to spot whenever I want to hang out with friends in Abuja. The vibes are unmatched."</p>
                 <p class="testimonial-author">— Chioma A.</p>
             </div>
             <div class="testimonial-card fade-in">
-                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <div class="testimonial-stars">★★★★★</div>
                 <p class="testimonial-text">"Perfect spot to hang out in Abuja. The karaoke nights are so much fun, and the coffee is actually really good. Love this place!"</p>
                 <p class="testimonial-author">— Tunde O.</p>
             </div>
             <div class="testimonial-card fade-in">
-                <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                <div class="testimonial-stars">★★★★★</div>
                 <p class="testimonial-text">"The energy here is incredible. Great music, delicious food, and friendly staff. Crush Cafe has become my weekend ritual."</p>
                 <p class="testimonial-author">— Sarah M.</p>
             </div>
+        </div>
+        <div class="testimonials-cta fade-in">
+            <p>Join hundreds of happy customers</p>
+            <button class="cta-primary" onclick="showOrderForm()">Order Now</button>
         </div>
     </section>
 
@@ -232,10 +284,10 @@
             <h2>Follow Our Vibe</h2>
             <p>See what's happening at Crush Cafe — live music, happy customers, and mouthwatering food</p>
             <div class="social-handle">
-                <span class="instagram-icon">📸</span>
-                <a href="https://instagram.com/crushcafeabj" target="_blank">@crushcafeabuja</a>
+                <span class="material-symbols-outlined instagram-icon">photo_camera</span>
+                <a href="https://instagram.com/crushcafeabj" target="_blank">@crushcafeabj</a>
             </div>
-            <p class="social-cta">Tag us in your photos and we'll feature you on our page! 🎉</p>
+            <p class="social-cta">Tag us in your photos and we'll feature you on our page!</p>
         </div>
     </section>
 
@@ -252,7 +304,7 @@
             <div class="step fade-in">
                 <div class="step-number">2</div>
                 <h3>Place Order</h3>
-                <p>Click "Buy" on any item or fill out our simple order form for instant service.</p>
+                <p>Click "Buy Now" on any item or fill out our simple order form for instant service.</p>
             </div>
             <div class="step fade-in">
                 <div class="step-number">3</div>
@@ -309,12 +361,20 @@
                     <label for="meal">Select Your Meal *</label>
                     <select id="meal" name="meal" required>
                         <option value="">Choose a meal...</option>
-                        <option value="Crush Club Sandwich - ₦7,500">Crush Club Sandwich - ₦7,500</option>
-                        <option value="Chicken Shawarma - ₦4,500">Chicken Shawarma - ₦4,500</option>
-                        <option value="Beef Burger - ₦11,250">Beef Burger - ₦11,250</option>
-                        <option value="Chicken Fried Rice - ₦11,250">Chicken Fried Rice - ₦11,250</option>
-                        <option value="Crush Special Noodles - ₦13,750">Crush Special Noodles - ₦13,750</option>
-                        <option value="Beef Goulash - ₦13,000">Beef Goulash - ₦13,000</option>
+                        <optgroup label="Coffee & Drinks">
+                            <option value="Signature Cappuccino - ₦2,500">Signature Cappuccino - ₦2,500</option>
+                            <option value="Iced Latte - ₦3,000">Iced Latte - ₦3,000</option>
+                            <option value="Tropical Smoothie - ₦2,000">Tropical Smoothie - ₦2,000</option>
+                            <option value="Fresh Juice - ₦1,800">Fresh Juice - ₦1,800</option>
+                        </optgroup>
+                        <optgroup label="Meals">
+                            <option value="Crush Club Sandwich - ₦7,500">Crush Club Sandwich - ₦7,500</option>
+                            <option value="Chicken Shawarma - ₦4,500">Chicken Shawarma - ₦4,500</option>
+                            <option value="Beef Burger - ₦11,250">Beef Burger - ₦11,250</option>
+                            <option value="Chicken Fried Rice - ₦11,250">Chicken Fried Rice - ₦11,250</option>
+                            <option value="Crush Special Noodles - ₦13,750">Crush Special Noodles - ₦13,750</option>
+                            <option value="Beef Goulash - ₦13,000">Beef Goulash - ₦13,000</option>
+                        </optgroup>
                     </select>
                 </div>
                 
@@ -354,28 +414,28 @@
         <div class="contact-content">
             <div class="contact-info">
                 <div class="contact-item fade-in">
-                    <div class="contact-icon">📍</div>
+                    <span class="material-symbols-outlined contact-icon">location_on</span>
                     <div class="contact-item-text">
                         <h3>Location</h3>
                         <p>1st avenue, Bonny B corner shop,<br> Gwarinpa, Abuja</p>
                     </div>
                 </div>
                 <div class="contact-item fade-in">
-                    <div class="contact-icon">📞</div>
+                    <span class="material-symbols-outlined contact-icon">call</span>
                     <div class="contact-item-text">
                         <h3>Phone</h3>
                         <p>+234 810 984 0554</p>
                     </div>
                 </div>
                 <div class="contact-item fade-in">
-                    <div class="contact-icon">📧</div>
+                    <span class="material-symbols-outlined contact-icon">mail</span>
                     <div class="contact-item-text">
                         <h3>Email</h3>
                         <p>hello@crushcafe.ng</p>
                     </div>
                 </div>
                 <div class="contact-item fade-in">
-                    <div class="contact-icon">⏰</div>
+                    <span class="material-symbols-outlined contact-icon">schedule</span>
                     <div class="contact-item-text">
                         <h3>Hours</h3>
                         <p>Mon - Sat: 8:00 AM - 10:00 PM<br>Sunday: 10:00 AM - 8:00 PM</p>
@@ -405,11 +465,11 @@
 
     <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Crush Cafe Abuja. All rights reserved. Crafted with ❤️ in Nigeria</p>
+        <p>&copy; 2026 Crush Cafe Abuja. All rights reserved. Crafted with love in Nigeria</p>
     </footer>
 
     <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/2348109840554" class="floating-whatsapp" target="_blank" title="Chat with us on WhatsApp">
+    <a href="https://wa.me/2348109840554?text=Hi!%20I'm%20interested%20in%20ordering%20from%20Crush%20Cafe" class="floating-whatsapp" target="_blank" title="Chat with us on WhatsApp">
         <svg class="whatsapp-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M16.004 0C7.174 0 0 7.176 0 16c0 2.855.756 5.544 2.085 7.922L.08 31.584l8.064-2.112C10.32 30.36 13.068 31.2 16.004 31.2c8.83 0 16-7.176 16-16S24.834 0 16.004 0zm8.288 22.4c-.368.992-1.824 1.888-2.816 1.984-.992.096-2.224.176-3.52-.96-1.92-1.728-3.136-4.032-3.232-4.128-.096-.096-.08-.144-.08-.192 0-.048-.032-.08-.08-.128-.048-.048-2.24-1.088-2.24-2.144 0-1.056 1.424-1.44 1.92-1.52.048 0 .096-.016.144-.016.048 0 .08.016.112.048.032.032.464.528.464.528.016.048.24.288.24.288s.064.096.032.16c-.032.064-.048.096-.048.096-.016.048-.032.08-.016.128.016.048.24.368.528.64.384.368.848.512 1.36.432.512-.08 3.024-1.232 3.472-1.408.448-.176.736-.144 1.008.08.272.224.272 1.312.192 1.456-.08.144-.576 1.024-.576 1.024z" fill="white"/>
         </svg>
